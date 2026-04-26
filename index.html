@@ -3,20 +3,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Template</title>
+    <title>Typographix Gallery</title>
 
     <!-- <link rel="icon" type="image/png" href="" > -->
 
     <!-- Grab favicon from google  (might be unsupported in the future)-->
      <link rel="icon" type="image/png" href="https://www.google.com/s2/u/0/favicons?domain=codepen.io" />
-     <!--FontAwesome v5-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+     
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="scrollbar.css">
 </head>
 <body>
-<h1>Hello, World!</h1>
+    
+    <!-- sticky navbar -->
+     <nav id="navbar">
+        <div class="nav-left">
+            <h1 id="logo">Typographix</h1>
+        </div>
+
+        <div class="nav-right">
+            <a href="/">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+     </nav>
+
+     <!-- loader -->
+      <div class="loader-container">
+        <div id="loader">
+            <div class="square color1"></div>
+            <div class="square color2"></div>
+            <div class="square color3"></div>
+        </div>
+      </div>
+
+     <!-- Main Content -->
+      <div class="grid">
+        <div class="item item1">
+            <img src="https://picsum.photos/800?1" alt="Abstract random image">
+            <div class="caption">Caption 1 goes here</div>
+        </div>
+        <div class="item item2">
+            <img src="https://picsum.photos/800?2" alt="Abstract random image">
+            <div class="caption">Caption 2 goes here</div>
+        </div>
+        <div class="item item3">
+            <img src="https://picsum.photos/800?3" alt="Abstract random image">
+            <div class="caption">Caption 3 goes here</div>
+        </div>
+        <div class="item item4">
+            <img src="https://picsum.photos/800?4" alt="Abstract random image">
+            <div class="caption">Caption 4 goes here</div>
+        </div>
+        <div class="item item5">
+            <img src="https://picsum.photos/800?5" alt="Abstract random image">
+            <div class="caption">Caption 5 goes here</div>
+        </div>
+        <div class="item item6">
+            <img src="https://picsum.photos/800?6" alt="Abstract random image">
+            <div class="caption">Caption 6 goes here</div>
+        </div>
+        <div class="item item7">
+            <img src="https://picsum.photos/800?7" alt="Abstract random image">
+            <div class="caption">Caption 7 goes here</div>
+        </div>
+        <div class="item item8">
+            <img src="https://picsum.photos/800?8" alt="Abstract random image">
+            <div class="caption">Caption 8 goes here</div>
+        </div>
+        <div class="item item9">
+            <img src="https://picsum.photos/800?9" alt="Abstract random image">
+            <div class="caption">Caption 9 goes here</div>
+        </div>
+        <div class="item item10">
+            <img src="https://picsum.photos/800?10" alt="Abstract random image">
+            <div class="caption">Caption 10 goes here</div>
+        </div>
+      </div>
+
+
+      <!-- footer -->
+       <footer>
+        <small>&copy; 2026 Typographix</small>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f" title="Facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter" title="Twitter (X)"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram" title="Instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in" title="Linkedin"></i></a>
+        </div>
+       </footer>
+
 
     <!-- Script -->
+     <script src="https://kit.fontawesome.com/9e8a04de0d.js" crossorigin="anonymous"></script>
      <script src="script.js"></script>
+     
 </body>
 </html>
